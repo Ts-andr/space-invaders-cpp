@@ -7,16 +7,20 @@ Alien::Alien(AlienType type, Vector2 position)
     {
         case AlienType::Type1:
             m_image = LoadTexture("assets/alien_1.png");
-            break;.png
-        case AlienType::Type2:.png
+            break;
+        case AlienType::Type2:
             m_image = LoadTexture("assets/alien_2.png");
-            break;.png
-        case AlienType::Type3:.png
+            break;
+        case AlienType::Type3:
             m_image = LoadTexture("assets/alien_3.png");
-            break;.png
-        case default:.png
+            break;
+        default:
             m_image = LoadTexture("assets/alien_1.png");
             break;
     }
 }
 
+void Alien::draw() const
+{
+    DrawTextureV(m_image, m_position, WHITE);
+}

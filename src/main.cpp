@@ -1,6 +1,6 @@
 #include "raylib.h"
 #include "../include/Game.hpp"
-#include "../include/Obstacle.hpp"
+#include "../include/Alien.hpp"
 
 int main()
 {
@@ -13,6 +13,7 @@ int main()
 
     // -- initGame()
     Game myGame;
+    Alien alien(AlienType::Type1, {100, 100});
 
     while(WindowShouldClose() == false)
     {
@@ -28,6 +29,7 @@ int main()
 
         // 4- tout ce qui doit apparaitre: drawGame()
         myGame.draw();
+        alien.draw();
 
         // 5- Fin du dessin
         EndDrawing();

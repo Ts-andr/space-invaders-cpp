@@ -6,7 +6,7 @@
 class Alien
 {
     public:
-        Alien(Alientype type,Vector2 position);
+        Alien(AlienType type,Vector2 position);
         void draw() const;
 
     private:
