@@ -1,5 +1,4 @@
 #include "../include/Spaceship.hpp"
-#include <iostream>
 
 Spaceship::Spaceship()
     :m_image{LoadTexture("assets/spaceship.png")},
@@ -42,7 +41,7 @@ void Spaceship::update()
         m_lasers[i].update();
 
     deleteInactiveLaser(); // netoyage automatique
-    std::cout << "Taille vector: " << m_lasers.size() << std::endl;
+    // std::cout << "Taille vector: " << m_lasers.size() << std::endl;
 }
 
 // -------------------------------------------------------------------------------------------------
