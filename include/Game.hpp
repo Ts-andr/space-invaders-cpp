@@ -1,6 +1,7 @@
 #pragma once
 
 #include "Spaceship.hpp"
+#include "Obstacle.hpp"
 
 class Game
 {
@@ -15,4 +16,7 @@ class Game
 
     private:
         Spaceship m_spaceship;
+        std::vector<Obstacle> m_obstacles; // tab d'obstacle
+
+        std::vector<Obstacle> createObstacle(); // fonc pour créer pls obstacles
 };

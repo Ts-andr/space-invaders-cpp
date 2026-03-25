@@ -13,7 +13,6 @@ int main()
 
     // -- initGame()
     Game myGame;
-    Obstacle obstacle({100,100});
 
     while(WindowShouldClose() == false)
     {
@@ -29,7 +28,6 @@ int main()
 
         // 4- tout ce qui doit apparaitre: drawGame()
         myGame.draw();
-        obstacle.draw();
 
         // 5- Fin du dessin
         EndDrawing();

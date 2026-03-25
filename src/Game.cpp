@@ -2,7 +2,9 @@
 // #include <iostream>
 
 Game::Game()
-{}
+{
+    m_obstacles = createObstacle(); // créer et stocker les obstacles
+}
 
 Game::~Game()
 {}
@@ -12,6 +14,10 @@ Game::~Game()
 void Game::draw() const
 {
     m_spaceship.draw();
+
+    // pour dessiner les obstacles
+    for(const auto& obs: m_obstacles)
+        obs.draw();
 }
 
 void Game::update()
@@ -28,5 +34,17 @@ void Game::handleInput()
         m_spaceship.moveRight();
     if(IsKeyDown(KEY_SPACE))
         m_spaceship.fireLaser();
+}
+
+std::vector<Obstacle> Game::createObstacle()
+{
+    std::vector<Obstacle> obstacles;
+
+    obstacles.push_back(Obstacle({100, 500}));
+    obstacles.push_back(Obstacle({250, 500}));
+    obstacles.push_back(Obstacle({400, 500}));
+    obstacles.push_back(Obstacle({550, 500}));
+
+    return obstacles;
 }
 
