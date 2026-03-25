@@ -1,0 +1,17 @@
+# Executable
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Raylib
+lib/
+include/raylib/
+
+# Temp files
+*.log
+*.tmp
+
+# file txt
+.txt

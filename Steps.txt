@@ -1,0 +1,13 @@
+1- Setup the Game Loop
+    - create game window
+    - updating positions
+    - drawing objects
+2- Creating the Spaceship
+3- Lasers of Spaceship & Alien
+4- Create Obstacles
+5- Create Aliens
+6- Create Mystery Ship
+7- Check for collisios
+8- Game Over
+9- Add Scoring
+10- Adding sounds
